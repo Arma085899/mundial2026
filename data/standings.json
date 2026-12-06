@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "football-data.org+openfootball/worldcup.json",
-    "updated_at": "2026-12-05T18:09:19.979Z"
+    "updated_at": "2026-12-06T00:03:15.866Z"
   },
   "groups": [
     {
@@ -399,7 +399,7 @@
             "id": 9460,
             "name": "Curaçao",
             "short_name": "Curaçao",
-            "tla": "CUR",
+            "tla": "CUW",
             "crest": "https://crests.football-data.org/curacao.svg"
           },
           "played": 3,
